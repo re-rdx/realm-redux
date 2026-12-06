@@ -84,7 +84,3 @@ Everything happens in the **[Realm Redux Discord](https://discord.gg/WyqjpeeQg6)
     <img src="https://img.shields.io/badge/JOIN%20THE%20REALM%20REDUX%20DISCORD%20NOW-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Realm Redux Discord Now" />
   </a>
 </p>
-
----
-
-<p align="center">&copy; 2026 Realm Redux (RLM RDX). All rights reserved.</p>
